@@ -17,9 +17,9 @@ int binsearch(int x, int v[], int n) {
         printf("binsearch: searching %d: hit #%d element: %d\n", x, mid, v[mid]);
 
         if (x < v[mid]) {
-            high = mid;
+            high = mid - 1;
         } else if (x > v[mid]) {
-            low = mid;
+            low = mid + 1;
         } else {
             return mid;
         }
