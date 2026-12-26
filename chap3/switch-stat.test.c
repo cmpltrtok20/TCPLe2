@@ -14,7 +14,10 @@ int main() {
         }
     }
 
-    printf("Please input arbitrury characters as your with. Please represent your end of input with a CTRL+D. At the last, we will statists how many specific digit, whitespace characters, and other characters you have entered.\n");    
+    printf("Please input arbitrury characters as your wish.\n");
+    printf("Please represent your end of input with a CTRL+D.\n");
+    printf("At the last, we will statists how many specific digit,\n");
+    printf("whitespace characters, and other characters you have entered.\n");    
 
     {
         int ch = EOF; /* The character. */
