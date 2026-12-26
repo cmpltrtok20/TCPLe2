@@ -13,20 +13,35 @@ int main() {
 
     int length_of_vector001 = sizeof(vector001) / sizeof(vector001[0]);
 
+    /* Print index and elements of the vector. */
+    {
+        int i = 0;
+
+        printf("----------------The vector----------------\n");
+        
+        for (i = 0; i < length_of_vector001; ++ i) {
+            printf("#%d: %d\n", i, vector001[i]);
+        }
+
+        printf("----------------The vector (over)----------------\n");
+    }
+
     /* test 001 on vector 001  */
     {
         int i = 0;
         int location = 0;
         
-        for (i = -5; i <= 33; i ++) {
+        for (i = -5; i <= 33; ++ i) {
 
-            printf("Searching %d ...\n", i);
+            printf("-------- Searching %d ...\n", i);
             location = binsearch(i, vector001, length_of_vector001);
             if (-1 == location) {
-                printf("Not found.");
+                printf(">>>> Not found.\n");
             } else {
-                printf("Found at index #%d\n", location);
+                printf(">>>> Found at index #%d\n", location);
             }
+            printf("-------- Searching %d (Over)\n", i);
+
         }
 
     } 
